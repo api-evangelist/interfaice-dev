@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-InterfAIce is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://interfaice.dev/
+InterfAIce provides AI-driven interface solutions that enable developers to integrate natural language processing and conversational agents into their applications. The company emphasizes privacy, security, and compliance, offering tools for onboarding, API access, and developer support. Their platform includes documentation, quickstart guides, a blog, and community resources, all hosted on interfaice.dev. InterfAIce is run by Arkeous LLC, focusing on delivering reliable AI interface services.
+
+**Areas:** Company · AI · Interface · NLP · DeveloperTools
+
+## InterfAIce on APIs.io
+
+Everything profiled for InterfAIce is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/interfaice-dev/](https://apis.io/providers/interfaice-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [InterfAIce Hooks API](https://apis.io/apis/interfaice-dev/interfaice-dev-hooks-api/) — The Hooks API from InterfAIce, for hooks.
+- [InterfAIce Inbox API](https://apis.io/apis/interfaice-dev/interfaice-dev-inbox-api/) — The Inbox API from InterfAIce, for inbox.
+- [InterfAIce Me API](https://apis.io/apis/interfaice-dev/interfaice-dev-me-api/) — The Me API from InterfAIce, for me.
+- [InterfAIce Projects API](https://apis.io/apis/interfaice-dev/interfaice-dev-projects-api/) — The Projects API from InterfAIce, for projects.
+- [InterfAIce Team API](https://apis.io/apis/interfaice-dev/interfaice-dev-team-api/) — The Team API from InterfAIce, for team.
+- [InterfAIce Watch API](https://apis.io/apis/interfaice-dev/interfaice-dev-watch-api/) — The Watch API from InterfAIce, for watch.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [InterfAIce Agentic Access](https://apis.io/agentic-access/interfaice-dev/interfaice-dev-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [InterfAIce API Rules](https://apis.io/rules/interfaice-dev/interfaice-dev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [InterfAIce Authentication](https://apis.io/security/interfaice-dev/interfaice-dev-authentication/)
+- [InterfAIce Domain Security](https://apis.io/security/interfaice-dev/interfaice-dev-domain-security/)
+- [InterfAIce Vulnerability Disclosure](https://apis.io/security/interfaice-dev/interfaice-dev-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://interfaice.dev/)
+- [Documentation](https://interfaice.dev/docs)
+- [Getting started](https://interfaice.dev/docs/getting-started)
+- [API reference](https://interfaice.dev/llms.txt)
+- [Pricing](https://docs.github.com/en/copilot/get-started/plans)
+- [Sign up](https://interfaice.dev/signup)
+- [Blog](https://interfaice.dev/blog)
+- [Security](https://interfaice.dev/security)
+- [Terms of service](https://interfaice.dev/terms)
+- [Privacy policy](https://interfaice.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 49.9** — developing · rubric 0.46.3 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 45.8 |
+| Contract governance | 65.5 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 57.4 |
+| Access clarity | 36.2 |
+
+**Agent readiness 45.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | quarter (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 29.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/interfaice-dev/](https://apis.io/providers/interfaice-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for InterfAIce: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/interfaice-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
